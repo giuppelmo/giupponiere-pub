@@ -1,5 +1,5 @@
 // service worker: tiene tutto in cache, così l'app funziona senza rete
-const C = "giupponiere-374735e3fb43";
+const C = "giupponiere-c9c37b8e0570";
 const FILES = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 self.addEventListener("install", e => e.waitUntil(
   caches.open(C).then(c => c.addAll(FILES.map(f => new Request(f, {cache: "reload"})))).then(() => self.skipWaiting())));
